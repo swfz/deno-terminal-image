@@ -1,5 +1,10 @@
 # deno-terminal-image
 
+> [!IMPORTANT]
+> Moved to [terminal-image.swfz.dev](https://terminal-image.swfz.dev/generator)
+> ([swfz/terminal-image](https://github.com/swfz/terminal-image)). The parameters are the same, so just replace the
+> host. `terminal-image.swfz.deno.net` will stop working when Deno Deploy shuts down.
+
 OGP Image builder
 
 ## url

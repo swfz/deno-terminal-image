@@ -2,6 +2,7 @@ import { createCanvas } from "canvas";
 import { render } from "./render.ts";
 import { getParams } from "./params.ts";
 import { log } from "./logger.ts";
+import { MOVED_NOTICE, renderNotice } from "./notice.ts";
 import { serveDir, serveFile } from "@std/http/file-server";
 
 const port = 8080;
@@ -35,6 +36,7 @@ const handler = async (request: Request): Promise<Response> => {
   ctx.font = "50pt notosans";
 
   render(ctx, { ...params, width, height });
+  renderNotice(ctx, MOVED_NOTICE, width);
 
   const headers = new Headers();
   headers.set("content-type", "image/png");
